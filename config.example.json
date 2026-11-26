@@ -1,0 +1,47 @@
+{
+  "host": "0.0.0.0",
+  "port": 3210,
+  "accessKey": "请设置仅同事知晓的口令",
+  "schedule": {
+    "enabled": false,
+    "timezone": "Asia/Shanghai",
+    "times": [
+      "09:30",
+      "12:00"
+    ]
+  },
+  "saihe": {
+    "url": "https://zbyy.irobotbox.com/Manager/index.aspx",
+    "username": "",
+    "password": ""
+  },
+  "priceSync": {
+    "enabled": true,
+    "intervalMinutes": 30,
+    "lookbackDays": 0
+  },
+  "znl": {
+    "customer": "ZB",
+    "mode": "clipboard",
+    "executable": "D:/软件安装路径/正能量/minierp/ZNLERP_Mini.exe"
+  },
+  "dingtalk": {
+    "webhook": "",
+    "secret": "",
+    "keyword": "采购审核",
+    "reviewUrl": "http://192.168.1.181:3210/"
+  },
+  "runtime": {
+    "python": "",
+    "powershell": ""
+  },
+  "ai": {
+    "enabled": true,
+    "model": "gemini-3.5-flash-lite",
+    "fallbackModel": "gemini-3.1-flash-lite",
+    "batchSize": 20,
+    "minIntervalMs": 13000,
+    "confidenceThreshold": 0.85,
+    "feedbackLimit": 12
+  }
+}

@@ -1,0 +1,9 @@
+data/
+config.local.json
+*.log
+gemini.key.txt
+__pycache__/
+*.pyc
+
+archive/
+@AutomationLog.txt
